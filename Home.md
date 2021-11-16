@@ -1,6 +1,6 @@
 mongo db note
 
-### **add doc**
+## **add doc**
 - db.<collection>.insertOne(...)
 - db.<collection>.insertMany(...)
 - by for loop:
@@ -12,13 +12,13 @@ for(var i=0; i< 5; i++) {
 db.alpha.insertOne({a: 'a'+i, b: 'b' + i, c: 'c' + 1})
 }
 
-### **delete**
+## **delete**
 
 - db.<collection>.deleteOne(...)
 - db.<collection>.deleteMany(...)
 
-### **Collection**
-* capped collection
+## **Collection**
+### capped collection
 => Capped collections are fixed-size collections that support high-throughput operations that insert and retrieve documents based on insertion order. 
 => Capped collections work in a way similar to circular buffers: once a collection fills its allocated space, it makes room for new documents by overwriting the oldest documents in the collection.
 1. If an update or a replacement operation changes the document size, the operation will fail.
