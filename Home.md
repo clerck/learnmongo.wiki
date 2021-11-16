@@ -17,6 +17,15 @@ db.alpha.insertOne({a: 'a'+i, b: 'b' + i, c: 'c' + 1})
 - db.<collection>.deleteOne(...)
 - db.<collection>.deleteMany(...)
 
+## some operators
+### $all
+{<field>: {$all: [<val1>, ....]}}
+---> equivalent to **$and operator** of the specifield values
+{$and: [{<field>: <val1>}, {<field>: <val2>}, ....] }
+### $addToSet
+---> returns an array of all unique values
+{$addToSet: <expression>}
+
 ## **Collection**
 ### capped collection
 => Capped collections are fixed-size collections that support high-throughput operations that insert and retrieve documents based on insertion order. 
