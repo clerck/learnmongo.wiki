@@ -58,10 +58,31 @@
 * $or can be used also but if it's the same field so $in is good
 * `{ $or: [ { <expression1> }, { <expression2> }, ... , { <expressionN> } ] }`
 
-## **Collection**
+## **Db and Collections**
+### Views
+* ==> queryable object whose contents are defined by an aggregation pipeline on other collections or views.
+* ==> MongoDB does not persist the view contents to disk. A view's content is computed on-demand when a client queries the view
+* `db.createCollection(`
+  `"<viewName>",`
+  `{`
+    `"viewOn" : "<source>",`
+    `"pipeline" : [<pipeline>],`
+    `"collation" : { <collation> }`
+  `}`
+`)`
+or
+`db.createView(`
+  `"<viewName>",`
+  `"<source>",`
+  `[<pipeline>],`
+  `{`
+    `"collation" : { <collation> }`
+  `}`
+`)`
+
 ### capped collection
-=> Capped collections are fixed-size collections that support high-throughput operations that insert and retrieve documents based on insertion order. 
-=> Capped collections work in a way similar to circular buffers: once a collection fills its allocated space, it makes room for new documents by overwriting the oldest documents in the collection.
+* ==> Capped collections are fixed-size collections that support high-throughput operations that insert and retrieve documents based on insertion order. 
+* => Capped collections work in a way similar to circular buffers: once a collection fills its allocated space, it makes room for new documents by overwriting the oldest documents in the collection.
 1. If an update or a replacement operation changes the document size, the operation will fail.
 2. You cannot delete documents from a capped collection.
 To remove all documents from a collection, use the drop() method to drop the collection and recreate the capped collection.
