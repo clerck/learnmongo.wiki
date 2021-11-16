@@ -29,3 +29,11 @@ To remove all documents from a collection, use the drop() method to drop the col
 5. check if a collection is capped
 db.collection.isCapped()
  
+## **ObjectId**
+==> 12 bytes in length
+1. 4-byte timestamp value
+---> ObjectId's creation, measured in seconds since the Unix epoch
+2. 5-byte random value generated once per process
+---> unique value to the machine process
+3. 3-byte incrementing counter
+---> initialized to a random value 
