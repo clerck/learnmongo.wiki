@@ -11,7 +11,7 @@
 `}`
 
 `for(var i=0; i< 5; i++) {`
-`db.alpha.insertOne({a: 'a'+i, b: 'b' + i, c: 'c' + 1})`
+`db.alpha.insertOne({a: 'a'+i, b: 'b' + i, c: 'c' + i})`
 `}`
 
 ## **delete**
