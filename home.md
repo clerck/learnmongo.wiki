@@ -1,5 +1,5 @@
 **it's just a mongo db note.**
-* you can find all doc [https://docs.mongodb.com/manual/reference/](https://docs.mongodb.com/manual/reference/)
+* you can find all doc here [https://docs.mongodb.com/manual/reference/](https://docs.mongodb.com/manual/reference/)
 
 ## **add doc**
 
