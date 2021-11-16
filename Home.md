@@ -1,4 +1,4 @@
-mongo db note
+just a mongo db note
 
 ## **add doc**
 - db.<collection>.insertOne(...)
