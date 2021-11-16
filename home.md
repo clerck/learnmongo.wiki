@@ -16,8 +16,8 @@
 
 ## **delete**
 
-- db.<collection>.deleteOne(...)
-- db.<collection>.deleteMany(...)
+- `db.<collection>.deleteOne(...)`
+- `db.<collection>.deleteMany(...)`
 
 ## some operators
 ### $all
