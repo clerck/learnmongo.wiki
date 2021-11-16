@@ -1,4 +1,4 @@
-Welcome to the learnmongo wiki!
+mongo db note
 
 **add doc**
 - db.<collection>.insertOne(...)
@@ -11,6 +11,8 @@ db.<collection>.insertOne(...)
 for(var i=0; i< 5; i++) {
 db.alpha.insertOne({a: 'a'+i, b: 'b' + i, c: 'c' + 1})
 }
+
 **delete**
+
 - db.<collection>.deleteOne(...)
 - db.<collection>.deleteMany(...)
