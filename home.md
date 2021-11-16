@@ -57,6 +57,14 @@
 `{ field: { $in: [<value1>, <value2>, ... <valueN> ] } }`
 * $or can be used also but if it's the same field so $in is good
 * `{ $or: [ { <expression1> }, { <expression2> }, ... , { <expressionN> } ] }`
+## **ObjectId**
+==> 12 bytes in length
+1. 4-byte timestamp value
+---> ObjectId's creation, measured in seconds since the Unix epoch
+2. 5-byte random value generated once per process
+---> unique value to the machine process
+3. 3-byte incrementing counter
+---> initialized to a random value 
 
 ## **Db and Collections**
 ### Views
@@ -90,12 +98,3 @@ To remove all documents from a collection, use the drop() method to drop the col
 4. The aggregation pipeline stage $out cannot write results to a capped collection.
 5. check if a collection is capped
 db.collection.isCapped()
- 
-## **ObjectId**
-==> 12 bytes in length
-1. 4-byte timestamp value
----> ObjectId's creation, measured in seconds since the Unix epoch
-2. 5-byte random value generated once per process
----> unique value to the machine process
-3. 3-byte incrementing counter
----> initialized to a random value 
