@@ -19,12 +19,12 @@ db.alpha.insertOne({a: 'a'+i, b: 'b' + i, c: 'c' + 1})
 
 ## some operators
 ### $all
-{<field>: {$all: [<val1>, ....]}}
+`{<field>: {$all: [<val1>, ....]}}`
 ---> equivalent to **$and operator** of the specifield values
-{$and: [{<field>: <val1>}, {<field>: <val2>}, ....] }
+`{$and: [{<field>: <val1>}, {<field>: <val2>}, ....] }`
 ### $addToSet
 ---> returns an array of all unique values
-{$addToSet: <expression>}
+`{$addToSet: <expression>}`
 
 ## **Collection**
 ### capped collection
